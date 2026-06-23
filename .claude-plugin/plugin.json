@@ -1,0 +1,10 @@
+{
+  "name": "audit-trail",
+  "description": "审计留痕:执行 Bash 命令和修改文件(Edit/Write/NotebookEdit)时记录时间戳、工具名与命令/路径到审计日志。只读操作(Read/Glob/Grep)不记录。",
+  "version": "0.1.0",
+  "author": {
+    "name": "postyizhan"
+  },
+  "hooks": "./hooks/hooks.json",
+  "commands": "./commands"
+}

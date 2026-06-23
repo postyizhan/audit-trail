@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Edit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/audit.sh\" 2>/dev/null || true",
+            "statusMessage": "审计留痕中…"
+          }
+        ]
+      }
+    ]
+  }
+}

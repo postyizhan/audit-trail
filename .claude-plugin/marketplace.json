@@ -1,0 +1,13 @@
+{
+  "name": "audit-trail",
+  "owner": {
+    "name": "postyizhan"
+  },
+  "plugins": [
+    {
+      "name": "audit-trail",
+      "source": "./",
+      "description": "审计留痕:执行 Bash 命令和修改文件(Edit/Write/NotebookEdit)时记录时间戳、工具名与命令/路径到审计日志。只读操作不记录。"
+    }
+  ]
+}
